@@ -1,0 +1,17 @@
+[
+  { "id": 1, "text": "Never split the party.", "author": "Every Dungeon Master Ever" },
+  { "id": 2, "text": "The dice giveth and the dice taketh away.", "author": "Tabletop Wisdom" },
+  { "id": 3, "text": "Roleplay first, roll dice second.", "author": "Unknown Adventurer" },
+  { "id": 4, "text": "It's not about the loot, it's about the story you tell.", "author": "Veteran DM" },
+  { "id": 5, "text": "No plan survives contact with the players.", "author": "Frustrated Dungeon Master" },
+  { "id": 6, "text": "A natural 20 can solve almost anything.", "author": "Optimistic Player" },
+  { "id": 7, "text": "You can certainly try.", "author": "Dungeon Master" },
+  { "id": 8, "text": "Even the smallest goblin can change the fate of the realm.", "author": "Halfling Bard" },
+  { "id": 9, "text": "Don’t anger the wizard unless you like fireballs.", "author": "Common Tavern Saying" },
+  { "id": 10, "text": "Death is just another adventure.", "author": "Cleric of Kelemvor" },
+  { "id": 11, "text": "Your backstory matters more than your stats.", "author": "Storyteller's Guild" },
+  { "id": 12, "text": "The real treasure was the friends we made along the way.", "author": "Cheesy Bard" },
+  { "id": 13, "text": "Sometimes the monster is you.", "author": "Moral-Lesson DM" },
+  { "id": 14, "text": "When in doubt, cast Fireball.", "author": "Every Sorcerer" },
+  { "id": 15, "text": "Never trust a smiling rogue.", "author": "Wary Paladin" }
+]
